@@ -1,0 +1,16 @@
+{
+  "slug": "code-and-ai",
+  "title": "Coding Algos with JavaScript & AI",
+  "subtitle": "Write strategies in code, manage risk precisely, and use AI as a fast assistant you always verify.",
+  "level": "Intermediate",
+  "order": 5,
+  "icon": "code",
+  "description": "Move beyond the visual builder and write strategies in JavaScript using the Strategy Lab's code API and indicator library. You will learn to size positions by risk, place stops and targets in code, turn plain-English ideas into rules with AI, and debug the classic mistakes, including lookahead bias, before they cost you.",
+  "lessons": [
+    "your-first-code-strategy",
+    "the-ta-library",
+    "risk-and-orders-in-code",
+    "prompting-ai-for-strategies",
+    "debugging-and-lookahead"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "risk-and-live-trading",
+  "title": "Risk, Execution & Going Live",
+  "subtitle": "Size positions, survive drawdowns and move from backtest to paper trading and publishing.",
+  "level": "Advanced",
+  "order": 6,
+  "icon": "shield-check",
+  "description": "A backtest tells you what a set of rules did in the past. This course covers what decides whether you can actually trade them: position sizing and the Kelly criterion, the math of drawdowns and losing streaks, the gap between simulated and live fills, and spreading risk across several strategies. It ends with how to publish a bot to the Community honestly, and how to check someone else's before you trust it.",
+  "lessons": [
+    "position-sizing",
+    "risk-of-ruin-and-psychology",
+    "from-backtest-to-paper-trading",
+    "portfolio-thinking",
+    "publishing-to-community"
+  ]
+}

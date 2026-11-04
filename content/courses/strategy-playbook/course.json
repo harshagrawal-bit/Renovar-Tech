@@ -1,0 +1,17 @@
+{
+  "slug": "strategy-playbook",
+  "title": "Strategy Design Playbook",
+  "subtitle": "The main families of systematic strategies, how to build them, and how they fail.",
+  "level": "Intermediate",
+  "order": 3,
+  "icon": "target",
+  "description": "Take a strategy apart into its five parts, then work through trend following, mean reversion and breakouts: why each might work, the payoff shape to expect and the ways each one goes wrong. You finish with regime filters and exits, the two places where most strategies are won or lost, and you test every idea in the Strategy Lab.",
+  "lessons": [
+    "anatomy-of-a-strategy",
+    "trend-following",
+    "mean-reversion",
+    "breakout-systems",
+    "regime-filters-and-confluence",
+    "exits-and-stops"
+  ]
+}

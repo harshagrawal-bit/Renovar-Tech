@@ -1,0 +1,18 @@
+{
+  "slug": "backtesting-pro",
+  "title": "Backtesting Like a Professional",
+  "subtitle": "Learn how a backtest really works, which numbers matter, and how to tell a robust edge from a lucky curve.",
+  "level": "Intermediate",
+  "order": 4,
+  "icon": "flask-conical",
+  "description": "Go inside the backtest engine, learn the biases that quietly inflate results, and read every tab of the report like a professional. You will finish with a toolkit for stress-testing any strategy: Monte Carlo resampling, random-entry benchmarks, walk-forward analysis and the Probabilistic and Deflated Sharpe Ratios.",
+  "lessons": [
+    "how-a-backtest-engine-works",
+    "backtesting-biases",
+    "reading-the-report",
+    "drawdowns-and-recovery",
+    "trade-statistics",
+    "monte-carlo-and-randomness",
+    "overfitting-and-walk-forward"
+  ]
+}

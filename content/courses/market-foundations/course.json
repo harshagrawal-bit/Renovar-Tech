@@ -1,0 +1,16 @@
+{
+  "slug": "market-foundations",
+  "title": "Market Foundations",
+  "subtitle": "How markets, candles, orders and costs really work before you write a single rule.",
+  "level": "Beginner",
+  "order": 1,
+  "icon": "landmark",
+  "description": "Start here. You will learn what an algorithmic strategy actually is, how price data is packaged into bars, how orders get filled and what they really cost, and how long, short and leveraged positions make or lose money. The course ends with a tour of the markets you can test in the Strategy Lab and the data quirks each one hides.",
+  "lessons": [
+    "what-is-algo-trading",
+    "candles-and-timeframes",
+    "orders-fills-and-costs",
+    "long-short-and-leverage",
+    "market-types"
+  ]
+}

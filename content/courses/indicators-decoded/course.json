@@ -1,0 +1,17 @@
+{
+  "slug": "indicators-decoded",
+  "title": "Indicators Decoded",
+  "subtitle": "What the classic indicators actually compute, and what they can and cannot tell you.",
+  "level": "Beginner",
+  "order": 2,
+  "icon": "activity",
+  "description": "Moving averages, RSI, MACD, ATR, Bollinger Bands, ADX, Supertrend and volume tools, taken apart formula by formula with worked numbers. Each lesson shows exactly how the Strategy Lab computes the indicator, where it lags or misleads, and how to test a strategy built on it honestly.",
+  "lessons": [
+    "moving-averages",
+    "rsi-and-momentum",
+    "macd",
+    "volatility-atr-bollinger",
+    "trend-strength-adx-supertrend",
+    "volume-indicators"
+  ]
+}
